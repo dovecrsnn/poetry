@@ -1,0 +1,187 @@
+<head>
+        <title>Тест</title>
+    <script>
+        function checkTest() {
+            // Правильные ответы
+            let correctAnswers = {
+                q1: "1906",
+                q2: "Незнакомка",
+                q3: "Марина Цветаева",
+                q4: "Стихи о Прекрасной Даме",
+                q5: "1918"
+            };
+            
+            let score = 0;
+            let results = "";
+            
+          
+            for (let i = 1; i <= 5; i++) {
+                let selected = document.querySelector('input[name="q' + i + '"]:checked');
+                if (selected) {
+                    if (selected.value === correctAnswers['q' + i]) {
+                        score++;
+                    }
+                }
+            }
+            
+
+            results += "РЕЗУЛЬТАТ ТЕСТА: " + score + " из 5 (" + (score*20) + "%)\n";
+           
+            
+            if (score === 5) {
+                results += " Вы прекрасно знаете творчество Блока\n";
+            } else if (score >= 3) {
+                results += "Хорошо! Но можете повторить материал\n";
+            } else {
+                results += "Советуем внимательнее изучить разделы сайта\n";
+            }
+            
+           
+            results += "Правильные ответы:\n";
+            results += "1. 1906 год\n";
+            results += "2. «Незнакомка»\n";
+            results += "3. Марина Цветаева\n";
+            results += "4. «Стихи о Прекрасной Даме»\n";
+            results += "5. 1918 год\n";
+            
+            alert(results);
+        }
+    </script>
+</head>
+<body bgcolor="#1a1a2e" text="#f0ede8" link="#d4af37" vlink="#d4af37" alink="#f3d572">
+
+      <header>
+        <h1 align="center">Александр Александрович Блок</h1>
+        <p align="center"><i>Проверьте свои знания о поэте</i></p>
+        
+        <nav align="center">
+            <a href="index.html">Главная</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+            <a href="biography.html">Биография</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+            <a href="photo.html">Фотоальбом</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+            <a href="poetry.html">Поэзия</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+            <a href="analysis.html">Анализ поэзии</a>
+        </nav>
+        <hr color="#d4af37" width="80%">
+    </header>
+
+    <main>
+        <p align="center">
+            <font face="Georgia" size="4">
+                Тест по творчеству Александра Блока
+            </font>
+        </p>
+        <br>
+
+       
+        <table width="70%" align="center" cellpadding="15" bgcolor="#0f111a" style="border-radius: 20px;">
+            <tr>
+                <td align="center">
+                    <font face="Georgia" size="3">
+                         Выберите один правильный вариант ответа
+                    </font>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+   
+        <table width="70%" align="center" cellpadding="15" bgcolor="#0f111a" style="border-radius: 20px;">
+            <tr>
+                <td>
+                    <b><font size="4">Вопрос 1.</font></b> В каком году было написано стихотворение «Незнакомка»?
+                    <br><br>
+                    <input type="radio" name="q1" value="1904"> 1904 год<br>
+                    <input type="radio" name="q1" value="1906"> 1906 год<br>
+                    <input type="radio" name="q1" value="1912"> 1912 год<br>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+     
+        <table width="70%" align="center" cellpadding="15" bgcolor="#0f111a" style="border-radius: 20px;">
+            <tr>
+                <td>
+                    <b><font size="4">Вопрос 2.</font></b> Какое стихотворение начинается словами: «По вечерам над ресторанами...»?
+                    <br><br>
+                    <input type="radio" name="q2" value="Россия"> «Россия»<br>
+                    <input type="radio" name="q2" value="Незнакомка"> «Незнакомка»<br>
+                    <input type="radio" name="q2" value="Скифы"> «Скифы»<br>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+   
+        <table width="70%" align="center" cellpadding="15" bgcolor="#0f111a" style="border-radius: 20px;">
+            <tr>
+                <td>
+                    <b><font size="4">Вопрос 3.</font></b> Кто из поэтесс сказала о Блоке: «Блок — не только величайший поэт, но и совесть русской интеллигенции»?
+                    <br><br>
+                    <input type="radio" name="q3" value="Анна Ахматова"> Анна Ахматова<br>
+                    <input type="radio" name="q3" value="Марина Цветаева"> Марина Цветаева<br>
+                    <input type="radio" name="q3" value="Зинаида Гиппиус"> Зинаида Гиппиус<br>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+
+        <table width="70%" align="center" cellpadding="15" bgcolor="#0f111a" style="border-radius: 20px;">
+            <tr>
+                <td>
+                    <b><font size="4">Вопрос 4.</font></b> Как называется первый сборник стихов Блока, вышедший в 1904 году?
+                    <br><br>
+                    <input type="radio" name="q4" value="Нечаянная Радость"> «Нечаянная Радость»<br>
+                    <input type="radio" name="q4" value="Стихи о Прекрасной Даме"> «Стихи о Прекрасной Даме»<br>
+                    <input type="radio" name="q4" value="Снежная маска"> «Снежная маска»<br>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+
+        <table width="70%" align="center" cellpadding="15" bgcolor="#0f111a" style="border-radius: 20px;">
+            <tr>
+                <td>
+                    <b><font size="4">Вопрос 5.</font></b> В каком году была написана поэма «Скифы»?
+                    <br><br>
+                    <input type="radio" name="q5" value="1914"> 1914 год<br>
+                    <input type="radio" name="q5" value="1918"> 1918 год<br>
+                    <input type="radio" name="q5" value="1921"> 1921 год<br>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+
+        <table width="70%" align="center" cellpadding="15">
+            <tr>
+                <td align="center">
+                    <button onclick="checkTest()" style="background-color: #d4af37; color: #1a1a2e; padding: 12px 40px; font-size: 18px; font-weight: bold; border: none; border-radius: 30px; cursor: pointer;">
+                        Проверить результаты
+                    </button>
+                </td>
+            </tr>
+        </table>
+        
+        <br>
+        <hr color="#d4af37" width="50%">    
+    </main>
+
+    <br>
+    <footer align="center">
+        <hr color="#333" width="80%">
+        <font size="2" color="#888">
+            Сайт о творчестве Александра Блока | Серебряный век русской поэзии
+        </font>
+    </footer>
+
+</body>
+</html>
